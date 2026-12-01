@@ -102,9 +102,9 @@ SnowMelt_EPA<-function(Date, precip_mm, Tmax_C, Tmin_C, windSp_ms,Relhum_frac,sw
   rh 	<- log((windHt+0.001)/0.001)*log((tempHt+0.0002)/0.0002)/(0.41*0.41*windSp_ms*86400)	# (day/m) Thermal Resistance
   if (length(windSp_ms)==1) rh <- rep(rh,length(precip_mm))									##	creates a vector of rh values
   #-----------------------------------------------------------------------------------------
-  cloudiness 		<- EstCloudiness(Tmax_C,Tmin_C) # Cloudiness
+  # cloudiness 		<- EstCloudiness(Tmax_C,Tmin_C) # Cloudiness
   #-----------------------------------------------------------------------------------------
-  AE 				<- AtmosphericEmissivity(Tav, cloudiness)	# (-) Atmospheric Emissivity function
+  # AE 				<- AtmosphericEmissivity(Tav, cloudiness)	# (-) Atmospheric Emissivity function
   #-----------------------------------------------------
   #  New Variables	:
   SnowTemp 		<- rep(0,length(precip_m)) 		# Degrees C
